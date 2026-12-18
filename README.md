@@ -307,6 +307,7 @@ Most of the 115 closed stations are in Marseille and Cergy-Pontoise, which also 
 ## 👤 Author
 
 **Manikandan S**
+
 Aspiring Data Analyst | Advanced Excel | SQL | Power BI | Tableau | Python | Data Visualization & Business Insights
 
 * 🔗 LinkedIn: [https://www.linkedin.com/in/manikandan042/](https://www.linkedin.com/in/manikandan042/)
